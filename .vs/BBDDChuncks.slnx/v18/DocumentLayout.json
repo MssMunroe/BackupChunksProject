@@ -1,0 +1,223 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Practicas1\\Desktop\\Proyectos\\BBDDChuncks\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{28C21E43-A77C-E7F2-B878-17FF2CFBC6BD}|BBDDChuncks\\BBDDChuncks.csproj|c:\\users\\practicas1\\desktop\\proyectos\\bbddchuncks\\bbddchuncks\\helpers\\filefilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28C21E43-A77C-E7F2-B878-17FF2CFBC6BD}|BBDDChuncks\\BBDDChuncks.csproj|solutionrelative:bbddchuncks\\helpers\\filefilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28C21E43-A77C-E7F2-B878-17FF2CFBC6BD}|BBDDChuncks\\BBDDChuncks.csproj|c:\\users\\practicas1\\desktop\\proyectos\\bbddchuncks\\bbddchuncks\\settings\\chunksettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28C21E43-A77C-E7F2-B878-17FF2CFBC6BD}|BBDDChuncks\\BBDDChuncks.csproj|solutionrelative:bbddchuncks\\settings\\chunksettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28C21E43-A77C-E7F2-B878-17FF2CFBC6BD}|BBDDChuncks\\BBDDChuncks.csproj|c:\\users\\practicas1\\desktop\\proyectos\\bbddchuncks\\bbddchuncks\\models\\backupmetadata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28C21E43-A77C-E7F2-B878-17FF2CFBC6BD}|BBDDChuncks\\BBDDChuncks.csproj|solutionrelative:bbddchuncks\\models\\backupmetadata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28C21E43-A77C-E7F2-B878-17FF2CFBC6BD}|BBDDChuncks\\BBDDChuncks.csproj|c:\\users\\practicas1\\desktop\\proyectos\\bbddchuncks\\bbddchuncks\\models\\chunkinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28C21E43-A77C-E7F2-B878-17FF2CFBC6BD}|BBDDChuncks\\BBDDChuncks.csproj|solutionrelative:bbddchuncks\\models\\chunkinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28C21E43-A77C-E7F2-B878-17FF2CFBC6BD}|BBDDChuncks\\BBDDChuncks.csproj|c:\\users\\practicas1\\desktop\\proyectos\\bbddchuncks\\bbddchuncks\\models\\filebackup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28C21E43-A77C-E7F2-B878-17FF2CFBC6BD}|BBDDChuncks\\BBDDChuncks.csproj|solutionrelative:bbddchuncks\\models\\filebackup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28C21E43-A77C-E7F2-B878-17FF2CFBC6BD}|BBDDChuncks\\BBDDChuncks.csproj|c:\\users\\practicas1\\desktop\\proyectos\\bbddchuncks\\bbddchuncks\\services\\encryptionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28C21E43-A77C-E7F2-B878-17FF2CFBC6BD}|BBDDChuncks\\BBDDChuncks.csproj|solutionrelative:bbddchuncks\\services\\encryptionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28C21E43-A77C-E7F2-B878-17FF2CFBC6BD}|BBDDChuncks\\BBDDChuncks.csproj|c:\\users\\practicas1\\desktop\\proyectos\\bbddchuncks\\bbddchuncks\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28C21E43-A77C-E7F2-B878-17FF2CFBC6BD}|BBDDChuncks\\BBDDChuncks.csproj|solutionrelative:bbddchuncks\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28C21E43-A77C-E7F2-B878-17FF2CFBC6BD}|BBDDChuncks\\BBDDChuncks.csproj|c:\\users\\practicas1\\desktop\\proyectos\\bbddchuncks\\bbddchuncks\\services\\hashservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28C21E43-A77C-E7F2-B878-17FF2CFBC6BD}|BBDDChuncks\\BBDDChuncks.csproj|solutionrelative:bbddchuncks\\services\\hashservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28C21E43-A77C-E7F2-B878-17FF2CFBC6BD}|BBDDChuncks\\BBDDChuncks.csproj|c:\\users\\practicas1\\desktop\\proyectos\\bbddchuncks\\bbddchuncks\\services\\backupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28C21E43-A77C-E7F2-B878-17FF2CFBC6BD}|BBDDChuncks\\BBDDChuncks.csproj|solutionrelative:bbddchuncks\\services\\backupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28C21E43-A77C-E7F2-B878-17FF2CFBC6BD}|BBDDChuncks\\BBDDChuncks.csproj|c:\\users\\practicas1\\desktop\\proyectos\\bbddchuncks\\bbddchuncks\\interfaces\\ibackupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28C21E43-A77C-E7F2-B878-17FF2CFBC6BD}|BBDDChuncks\\BBDDChuncks.csproj|solutionrelative:bbddchuncks\\interfaces\\ibackupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28C21E43-A77C-E7F2-B878-17FF2CFBC6BD}|BBDDChuncks\\BBDDChuncks.csproj|c:\\users\\practicas1\\desktop\\proyectos\\bbddchuncks\\bbddchuncks\\interfaces\\icompressionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28C21E43-A77C-E7F2-B878-17FF2CFBC6BD}|BBDDChuncks\\BBDDChuncks.csproj|solutionrelative:bbddchuncks\\interfaces\\icompressionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28C21E43-A77C-E7F2-B878-17FF2CFBC6BD}|BBDDChuncks\\BBDDChuncks.csproj|c:\\users\\practicas1\\desktop\\proyectos\\bbddchuncks\\bbddchuncks\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{28C21E43-A77C-E7F2-B878-17FF2CFBC6BD}|BBDDChuncks\\BBDDChuncks.csproj|solutionrelative:bbddchuncks\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FileFilter.cs",
+              "DocumentMoniker": "C:\\Users\\Practicas1\\Desktop\\Proyectos\\BBDDChuncks\\BBDDChuncks\\Helpers\\FileFilter.cs",
+              "RelativeDocumentMoniker": "BBDDChuncks\\Helpers\\FileFilter.cs",
+              "ToolTip": "C:\\Users\\Practicas1\\Desktop\\Proyectos\\BBDDChuncks\\BBDDChuncks\\Helpers\\FileFilter.cs",
+              "RelativeToolTip": "BBDDChuncks\\Helpers\\FileFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T11:09:04.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ChunkSettings.cs",
+              "DocumentMoniker": "C:\\Users\\Practicas1\\Desktop\\Proyectos\\BBDDChuncks\\BBDDChuncks\\Settings\\ChunkSettings.cs",
+              "RelativeDocumentMoniker": "BBDDChuncks\\Settings\\ChunkSettings.cs",
+              "ToolTip": "C:\\Users\\Practicas1\\Desktop\\Proyectos\\BBDDChuncks\\BBDDChuncks\\Settings\\ChunkSettings.cs",
+              "RelativeToolTip": "BBDDChuncks\\Settings\\ChunkSettings.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T11:08:45.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ChunkInfo.cs",
+              "DocumentMoniker": "C:\\Users\\Practicas1\\Desktop\\Proyectos\\BBDDChuncks\\BBDDChuncks\\Models\\ChunkInfo.cs",
+              "RelativeDocumentMoniker": "BBDDChuncks\\Models\\ChunkInfo.cs",
+              "ToolTip": "C:\\Users\\Practicas1\\Desktop\\Proyectos\\BBDDChuncks\\BBDDChuncks\\Models\\ChunkInfo.cs",
+              "RelativeToolTip": "BBDDChuncks\\Models\\ChunkInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T11:08:30.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FileBackup.cs",
+              "DocumentMoniker": "C:\\Users\\Practicas1\\Desktop\\Proyectos\\BBDDChuncks\\BBDDChuncks\\Models\\FileBackup.cs",
+              "RelativeDocumentMoniker": "BBDDChuncks\\Models\\FileBackup.cs",
+              "ToolTip": "C:\\Users\\Practicas1\\Desktop\\Proyectos\\BBDDChuncks\\BBDDChuncks\\Models\\FileBackup.cs",
+              "RelativeToolTip": "BBDDChuncks\\Models\\FileBackup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T11:08:23.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EncryptionService.cs",
+              "DocumentMoniker": "C:\\Users\\Practicas1\\Desktop\\Proyectos\\BBDDChuncks\\BBDDChuncks\\Services\\EncryptionService.cs",
+              "RelativeDocumentMoniker": "BBDDChuncks\\Services\\EncryptionService.cs",
+              "ToolTip": "C:\\Users\\Practicas1\\Desktop\\Proyectos\\BBDDChuncks\\BBDDChuncks\\Services\\EncryptionService.cs",
+              "RelativeToolTip": "BBDDChuncks\\Services\\EncryptionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T10:47:14.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BackupMetadata.cs",
+              "DocumentMoniker": "C:\\Users\\Practicas1\\Desktop\\Proyectos\\BBDDChuncks\\BBDDChuncks\\Models\\BackupMetadata.cs",
+              "RelativeDocumentMoniker": "BBDDChuncks\\Models\\BackupMetadata.cs",
+              "ToolTip": "C:\\Users\\Practicas1\\Desktop\\Proyectos\\BBDDChuncks\\BBDDChuncks\\Models\\BackupMetadata.cs",
+              "RelativeToolTip": "BBDDChuncks\\Models\\BackupMetadata.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T10:30:48.826Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HashService.cs",
+              "DocumentMoniker": "C:\\Users\\Practicas1\\Desktop\\Proyectos\\BBDDChuncks\\BBDDChuncks\\Services\\HashService.cs",
+              "RelativeDocumentMoniker": "BBDDChuncks\\Services\\HashService.cs",
+              "ToolTip": "C:\\Users\\Practicas1\\Desktop\\Proyectos\\BBDDChuncks\\BBDDChuncks\\Services\\HashService.cs",
+              "RelativeToolTip": "BBDDChuncks\\Services\\HashService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T10:51:36.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Practicas1\\Desktop\\Proyectos\\BBDDChuncks\\BBDDChuncks\\Program.cs",
+              "RelativeDocumentMoniker": "BBDDChuncks\\Program.cs",
+              "ToolTip": "C:\\Users\\Practicas1\\Desktop\\Proyectos\\BBDDChuncks\\BBDDChuncks\\Program.cs",
+              "RelativeToolTip": "BBDDChuncks\\Program.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAAD8AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T11:27:06.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IBackupService.cs",
+              "DocumentMoniker": "C:\\Users\\Practicas1\\Desktop\\Proyectos\\BBDDChuncks\\BBDDChuncks\\Interfaces\\IBackupService.cs",
+              "RelativeDocumentMoniker": "BBDDChuncks\\Interfaces\\IBackupService.cs",
+              "ToolTip": "C:\\Users\\Practicas1\\Desktop\\Proyectos\\BBDDChuncks\\BBDDChuncks\\Interfaces\\IBackupService.cs",
+              "RelativeToolTip": "BBDDChuncks\\Interfaces\\IBackupService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T10:28:12.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BackupService.cs",
+              "DocumentMoniker": "C:\\Users\\Practicas1\\Desktop\\Proyectos\\BBDDChuncks\\BBDDChuncks\\Services\\BackupService.cs",
+              "RelativeDocumentMoniker": "BBDDChuncks\\Services\\BackupService.cs",
+              "ToolTip": "C:\\Users\\Practicas1\\Desktop\\Proyectos\\BBDDChuncks\\BBDDChuncks\\Services\\BackupService.cs",
+              "RelativeToolTip": "BBDDChuncks\\Services\\BackupService.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAA5wDgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T13:07:44.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ICompressionService.cs",
+              "DocumentMoniker": "C:\\Users\\Practicas1\\Desktop\\Proyectos\\BBDDChuncks\\BBDDChuncks\\Interfaces\\ICompressionService.cs",
+              "RelativeDocumentMoniker": "BBDDChuncks\\Interfaces\\ICompressionService.cs",
+              "ToolTip": "C:\\Users\\Practicas1\\Desktop\\Proyectos\\BBDDChuncks\\BBDDChuncks\\Interfaces\\ICompressionService.cs",
+              "RelativeToolTip": "BBDDChuncks\\Interfaces\\ICompressionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T10:28:08.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Practicas1\\Desktop\\Proyectos\\BBDDChuncks\\BBDDChuncks\\appsettings.json",
+              "RelativeDocumentMoniker": "BBDDChuncks\\appsettings.json",
+              "ToolTip": "C:\\Users\\Practicas1\\Desktop\\Proyectos\\BBDDChuncks\\BBDDChuncks\\appsettings.json",
+              "RelativeToolTip": "BBDDChuncks\\appsettings.json",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAEkAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-26T14:11:03.999Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
